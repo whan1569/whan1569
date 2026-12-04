@@ -1,759 +1,885 @@
 # 이동환 | Donghwan Lee
 
-이 GitHub는 완성작만 전시한 포트폴리오가 아니라,
-제가 문제를 발견하고, 직접 구현해보고, 실제 사용 여부와 한계를 판단한 기록입니다.
+산업용 장비 제어 소프트웨어 개발 · 엔지니어링 자동화  
+데이터 엔지니어링 · 소프트웨어 시스템 개발 및 서비스 운영
 
-프로젝트를 단순히 **완성 / 미완성**으로 나누지 않습니다.
-대신 아래 기준으로 분류합니다.
+[GMT Labs](https://gmt-labs.com) · [Engineering Showcase](https://github.com/whan1569/Engineering-Showcase)
 
-* 실제로 사용 중인 프로젝트
-* 완성했지만 현재는 사용을 보류한 프로젝트
-* 구현 또는 검토 중 한계를 확인하고 중단한 프로젝트
-* 학습과 구조 이해를 위해 만든 프로젝트
-* 활동과 실무 기록을 남기기 위한 저장소
+## 01. 산업현장 경력 | 우진플라임
 
-일부 저장소는 하나의 성격만 가지지 않습니다.
-예를 들어 [Woojin_works](https://github.com/whan1569/Woojin_works)는 실제 업무에 기반한 기록이면서, 동시에 실무 활동과 현장 대응을 정리한 활동 기록 저장소이기도 합니다.
+B&R Automation Studio 기반 산업용 사출기 제어 소프트웨어 개발.
 
----
+- 고객사 맞춤 옵션 및 신규 기능 개발
+- 산업용 장비 제어 및 현장 장애 분석
+- 레거시 소프트웨어 구조 개선
+- 하드웨어 통합 및 실장비 제품 검증
+- 엔지니어링 자동화 도구 개발 및 사내 배포
+- SVN 기반 소프트웨어 형상관리
 
-## Project Archive Map
-
-<p align="center">
-  <a href="./Project_structure.png">
-    <img src="./Project_structure.png" alt="Project Archive Map" width="100%">
-  </a>
-</p>
-
----
-
-## Repository Status Map
-
-| 분류             | 의미                                                                                     |
-| -------------- | -------------------------------------------------------------------------------------- |
-| **실제 사용 중**    | 개인 업무, 데이터 분석, 시장 관찰, 실무 정리에 실제로 사용하거나 계속 개선 중인 프로젝트                                   |
-| **완성 후 사용 보류** | 핵심 기능은 구현했거나 실제 사용 경험이 있지만, 운영 비용, 데이터 확보, 시장성, 우선순위, 외부 환경 변화 등의 이유로 현재는 사용하지 않는 프로젝트 |
-| **한계 확인 후 중단** | 기술 가능성은 검토했지만, 성능, 비용, 유지보수성, 실사용 효율의 한계를 확인하고 중단한 프로젝트                                |
-| **학습 / 구조 실험** | 특정 기술, API, 프레임워크, 센서, 통신, DB 연동 구조를 이해하기 위해 만든 프로젝트                                   |
-| **활동 / 실무 기록** | 코드보다 경험, 문서, 현장 대응, 교육 과정, 산출물 기록이 중요한 저장소                                             |
-
----
-
-## Quick Repository Index
-
-| 분류             | Repositories                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| -------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| **실제 사용 중**    | [Woojin_works](https://github.com/whan1569/Woojin_works), [Coin](https://github.com/whan1569/Coin), [fund_data_collector](https://github.com/whan1569/fund_data_collector), [UN_Comtrade_Collector](https://github.com/whan1569/UN_Comtrade_Collector)                                                                                                                                                                                                                                             |
-| **완성 후 사용 보류** | [TradingBot](https://github.com/whan1569/TradingBot), [Nasdaq_crawler](https://github.com/whan1569/Nasdaq_crawler), [TOPIK](https://github.com/whan1569/TOPIK), [team3_web](https://github.com/whan1569/team3_web), [StepTrace_Android](https://github.com/whan1569/StepTrace_Android), [Item_listup](https://github.com/whan1569/Item_listup), [nara](https://github.com/whan1569/nara)                                                                                                             |
-| **한계 확인 후 중단** | [VisionDrive_Risk](https://github.com/whan1569/VisionDrive_Risk), [AutoBid_Bot](https://github.com/whan1569/AutoBid_Bot), [insurance_blockchain](https://github.com/whan1569/insurance_blockchain), [National_Fiscal_Evaluation](https://github.com/whan1569/National_Fiscal_Evaluation), [FairWay](https://github.com/whan1569/FairWay), [car_parts_scan](https://github.com/whan1569/car_parts_scan), [car_parts_scan-AutoML-MLflow-](https://github.com/whan1569/car_parts_scan-AutoML-MLflow-) |
-| **학습 / 구조 실험** | [ChatApp](https://github.com/whan1569/ChatApp), [C--MySql-connect](https://github.com/whan1569/C--MySql-connect), [aws_study](https://github.com/whan1569/aws_study), [AI_training](https://github.com/whan1569/AI_training), [Stock_charts](https://github.com/whan1569/Stock_charts), [bitcoin](https://github.com/whan1569/bitcoin), [SkinNote_OPS](https://github.com/whan1569/SkinNote_OPS)                                                                                             |
-| **활동 / 실무 기록** | [Woojin_works](https://github.com/whan1569/Woojin_works), [Team3](https://github.com/whan1569/Team3), [college_career](https://github.com/whan1569/college_career), [whan1569](https://github.com/whan1569/whan1569)                                                                                                                                                                                                                                                                                                                           |
-
----
+| 개발 영역 | 구현 결과 |
+|---|---|
+| Dynamic Configuration | 코드 라인 24.7% 감소 |
+| MHC Communication | 6개 통신 상태 및 장애 복구 구조 구현 |
+| User Log | 코드 라인 24.8% 감소 및 데이터 정합성 개선 |
+| CorePull | 병렬 공정 구현 및 독립 제어 모듈 개발 |
+| IOForge | HW·IO 구성 업무 자동화 및 사내 배포 |
+| FixMorph | 레거시 설정 데이터 이관 자동화 및 사내 배포 |
+| 제품 검증 | 실장비 자동운전, Dry Cycle, TRACE 계측 |
 
 <details>
-<summary><strong>1. 실제 사용 중</strong></summary>
+<summary><b>1.1. 실행 환경에 따른 소프트웨어 구조 설계</b></summary>
 
-<br>
+### Dynamic Configuration
 
-현재 개인 업무, 데이터 분석, 시장 관찰, 실무 정리 등에 직접 사용하거나 계속 개선 중인 프로젝트입니다.
+AR·IO·NC 구성 생성 로직의 실행 구조 개선.
+
+외부 응답을 기다릴 필요가 없는 순차 처리 기능에 STEP 기반 실행 구조가 적용되어 있었습니다. 여러 실행 상태를 관리할 필요가 없는 기능이었기 때문에 함수 호출 순서로 구조를 변경하고 구성 생성, 적용, 메모리 해제의 역할을 분리했습니다.
+
+| 측정 항목 | 개선 전 | 개선 후 |
+|---|---:|---:|
+| 비공백 코드 라인 | 458 | 345 |
+| 주석·공백 제외 | 401 | 312 |
+| STEP 참조 | 39 | 0 |
+| case 구문 | 25 | 4 |
+
+- 비공백 코드 기준 24.7% 감소
+- 주석·공백 제외 코드 기준 22.2% 감소
+
+### MHC Communication
+
+외부 장치와의 통신은 여러 Scan에 걸쳐 실행 상태를 유지해야 했습니다. 송수신 처리와 통신 상태를 분리하고 수신 기능은 매 Scan 실행하도록 변경했습니다.
+
+- 6개 통신 상태 구성
+- 송수신 및 초기화 역할 분리
+- Timeout, Retry, Watchdog 적용
+- 통신 실패 시 초기화 복귀 경로 구현
+
+장기 실장비 안정성은 별도 검증 대상으로 구분했습니다.
+
+</details>
+
+<details>
+<summary><b>1.2. 비동기 실행 및 메모리 생명주기</b></summary>
+
+온도카드 센서 타입 변경 시 화면 설정값과 실제 카드 적용값이 일치하지 않는 문제를 분석했습니다.
+
+여러 Scan에 걸쳐 실행되는 비동기 기능 블록에서 함수 지역변수를 참조하고 있었습니다. 기능 블록의 실행 기간과 참조 데이터의 생명주기가 일치하지 않는 구조였습니다.
+
+기존 센서 설정 로직을 유지하면서 참조 데이터 저장 영역을 Task 단위로 변경했습니다.
+
+- 비동기 실행 완료까지 참조 데이터 유지
+- 신규·기존 카드 타입 판별, 채널 매핑 및 센서값 변환 분리
+- 신형·구형 온도 표시 및 외부 온도 표시 오류 개선
+
+원격 적용 이후 실제 카드 설정값과 화면 설정값이 일치하는 것을 확인했습니다.
+
+</details>
+
+<details>
+<summary><b>1.3. 하드웨어 상태를 고려한 장애 복구</b></summary>
+
+비상정지 해제 이후 소프트웨어의 복구 판단 시점과 실제 하드웨어 복구 완료 시점이 일치하지 않는 문제를 분석했습니다.
+
+기존 안전 조건과 재가동 절차를 유지하면서 하드웨어의 정상 상태 확인을 반영하도록 복구 처리 구조를 변경했습니다.
+
+모터 교체 및 개선 소프트웨어 적용 이후 현장 시사출을 진행했으며, 해당 복구 조건에서 장비 전체의 전원을 다시 투입하지 않고 재가동할 수 있음을 확인했습니다.
+
+</details>
+
+<details>
+<summary><b>1.4. 공정 시퀀스 및 독립 제어 모듈 개발</b></summary>
+
+### CorePull 병렬 동작
+
+기존 순차 제어 구조에서 사출과 CorePull이 병렬로 동작하도록 고객사 맞춤 기능을 구현했습니다.
+
+상위 축 제어 상태와 실제 장비 동작의 일치를 고려해 공용 제어 구조를 분석하고 옵션의 실행 구조를 구성했습니다.
+
+- 공용 제어 파일 3개 유지
+- 1개 파일 수정
+- 요청한 병렬 공정 동작 정상 확인
+
+### 독립 CorePull 모듈
+
+옵션 추가 시 공용 제어 코드에 의존성이 누적되는 구조를 개선하기 위해 독립 모듈을 개발했습니다.
+
+| 구성 | 구현 내용 |
+|---|---|
+| 실행 환경 | 20ms Cyclic Task |
+| 소스 구조 | 독립 C/H 모듈 |
+| Context | 요청 시점 설정값 보존 |
+| 요청 관리 | Request ID 기반 요청·응답 구분 |
+| 상태 관리 | Bitmask 및 상태 기반 제어 |
+
+GCC C90 환경에서 호스트 테스트 10/10 통과. 실제 축 제어 연결 및 실장비 구동은 별도 검증 단계입니다.
+
+</details>
+
+<details>
+<summary><b>1.5. 데이터 처리 구조 및 정합성 개선</b></summary>
+
+### User Log Refactoring
+
+장비 설정값을 단위 문자열에 따라 변환한 뒤 다시 보정하는 과정에서 값이 중복 계산되는 문제를 분석했습니다.
+
+변환 규칙 선택과 실제 계산을 분리하고 최종값과 단위를 하나의 계산 경로에서 결정하도록 변경했습니다.
+
+| 측정 항목 | 개선 전 | 개선 후 |
+|---|---:|---:|
+| 비공백 코드 라인 | 721 | 542 |
+| 주석·공백 제외 | 637 | 494 |
+
+- 비공백 코드 24.8% 감소
+- 주석·공백 제외 코드 22.4% 감소
+- 속도 로그 스케일 오류 보정 및 중복 변환 제거
+- 기존 Heater 상태 및 외부 온도·CMS 통신 기능 유지
+
+별도로 REC·FIX 반복 저장 시 파일명 길이가 증가하여 로딩이 정체되는 문제를 수정했습니다.
+
+</details>
+
+<details>
+<summary><b>1.6. 하드웨어 통합, 형상관리 및 제품 검증</b></summary>
+
+### Hardware & Software Integration
+
+- CPU 및 하드웨어 모듈 구성 정합성 확인
+- 모듈과 Library 버전 호환성 및 Data Object 검토
+- POWERLINK / X2X 구성 확인
+- Automation Studio 4.3 → 4.12 개발 환경 분기
+
+### SVN 형상관리
+
+| 관리 영역 | 대상 |
+|---|---|
+| 소스 및 구성 | Logical, Physical |
+| 프로젝트 | APJ, PKG 및 참조 파일 |
+| 의존성 | Library 및 버전 정보 |
+| 생성 산출물 | Binaries, Diagnosis, Temp 등 |
+
+제품별 개발 환경의 재현을 위해 관리 대상과 재생성 가능한 산출물을 구분했습니다. TH·DL 기종군의 보존된 SVN 변경 기록 22건 중 20건의 상세 변경 내용을 정리했습니다.
+
+### 제품 검증
+
+- 실장비 기본 동작 및 개별 장치 제어
+- 자동운전 시퀀스 및 Dry Cycle
+- NEP 성능 시현 기술지원 및 PLC TRACE 기반 동작시간 계측
+
+시험한 범위 내에서 검증 결과를 기록했습니다.
+
+</details>
+
+
+[산업현장 기술 기록](https://github.com/whan1569/Woojin_works)
+
+### IOForge | 엔지니어링 자동화
+
+산업용 장비의 하드웨어 및 I/O 구성 정보를 편집하고 설정 산출물을 생성하는 Windows 데스크톱 프로그램.
+
+**Python · PySide6 · JSON · XML · CSV**
+
+| 항목 | 구현 결과 |
+|---|---|
+| 집중 구현 및 실장비 시험 | 4일, 사전 정보수집 제외 |
+| 생성 산출물 | HW XML, IO XML, CSV |
+| 하드웨어 지원 | B&R, KEB, KEBA |
+| 배포 | 2026년 9월 핵심 기능 사내 배포 |
+
+<details>
+<summary><b>시스템 아키텍처 및 도메인 모델</b></summary>
+
+```mermaid
+flowchart TD
+    A["IOForge Editor"] --> C["공통 프로젝트 모델"]
+    B["Admin Studio"] --> C
+    C --> D["구성 검증 및 생성기"]
+    D --> E["HW XML"]
+    D --> F["IO XML"]
+    D --> G["IO CSV"]
+```
+
+HW 구성, I/O 매핑 및 확인 문서를 동일한 프로젝트 모델을 기준으로 생성하도록 구성했습니다.
+
+| 데이터 모델 | 관리 대상 |
+|---|---|
+| Controller / Node | 제어기 및 통신 구성 |
+| Rack / Slot | 물리적 장착 위치 |
+| Module / Card | 카드 정의 및 생성 규칙 |
+| Channel / Signal | 입출력 채널 및 프로그램 변수 |
+| Standard | 장비별 표준 구성 |
+| Project | 개별 장비 구성 |
+
+카드와 신호 정보를 JSON 기반으로 분리하고 내부 객체 ID와 물리 주소를 별도로 관리했습니다. 신규 카드와 신호 추가 시 핵심 프로그램 변경 범위를 줄였습니다.
+
+</details>
+
+<details>
+<summary><b>로컬 실행 및 공유 데이터 관리</b></summary>
+
+현장의 장비별 예외사항을 파악하기 전에 중앙 표준을 확정하면 예외가 발생할 때마다 중앙 구조를 변경해야 하는 문제가 있었습니다.
+
+로컬에서 장비 구성을 자유롭게 편집하고 축적된 구성 중 검증된 데이터를 Standard로 등록하도록 설계했습니다.
+
+- 서버 연결과 독립적인 편집·저장·생성
+- 공유 저장소와 로컬 프로젝트 분리
+- Push/Pull 기반 프로젝트 공유
+- Standard 변경 이력 관리
+- 기존 사용자 데이터 보존 및 레거시 생성 옵션 마이그레이션
+- 백업 및 임시 파일을 활용한 저장 구조
+
+</details>
+
+<details>
+<summary><b>생성 데이터 정합성 및 UI 성능 개선</b></summary>
+
+### 생성 데이터 검증
+
+동일한 모델에서 생성된 파일이 서로 일치하더라도 실제 하드웨어 구성과 일치한다는 보장은 없습니다. 실제 카드 배열, 물리적 슬롯 순서, 모션 구성 및 생성 규칙을 독립적으로 검증하도록 구성했습니다.
+
+- 물리적 Rack·Slot 순서 기반 구성 생성
+- 모션 구성 및 IO 매핑 검증
+- 누락 항목과 불필요하게 생성된 항목 검사
+- 기존 Standard 호환성 유지
+
+### Qt UI Lifecycle
+
+화면 전환 시 위젯을 반복 생성하고 Delegate가 누적되는 구조를 개선했습니다.
+
+화면 전환과 데이터 변경을 구분하고 Qt Model의 dataChanged를 이용하여 필요한 표시 영역만 갱신하도록 변경했습니다.
+
+기존 객체를 재사용하도록 구성했으며 회귀 테스트에는 반복 탭 전환 400회와 객체 재사용 100회 시나리오를 포함했습니다.
+
+</details>
+
+<details>
+<summary><b>업무 처리 구조 및 배포 결과</b></summary>
+
+| 기존 업무 구조 | 개선 업무 구조 |
+|---|---|
+| 현장 구성 변경 | 현장 구성 변경 |
+| 전문 담당자 작업 요청 | IOForge 직접 편집 |
+| 작업 대기 | 구성 검사 |
+| HW·IO 파일 개별 수정 | 산출물 자동 생성 |
+| 결과 전달 | 최종 Build |
+| Build 및 장비 검증 | 실장비 검증 |
+
+현장 작업자가 장비 구성 정보를 직접 입력하고 산출물을 생성하도록 변경했습니다. 반복적인 요청·대기·전달 과정을 줄이고 최종 Build 및 실장비 검증은 유지했습니다.
+
+2026년 9월 핵심 기능 사내 배포 이후 레거시 호환성과 생성 규칙, UI 안정성을 개선했습니다.
+
+</details>
+
+
+### FixMorph | 레거시 데이터 마이그레이션
+
+구형 산업용 모니터의 설정값을 신형 프로그램의 데이터 구조에 맞게 이관하는 Windows 데스크톱 프로그램.
+
+**Python · PySide6 · Regex · Stack · Dictionary · CSV**
+
+| 항목 | 구현 결과 |
+|---|---|
+| 회귀 테스트 기준 | 경로·자료형 일치 필드 4,951개 |
+| 출력 | 변환 FIX 및 Audit CSV |
+| 데이터 보호 | 원본 파일 및 신형 구조 보존 |
+| 적용 | 사내 배포 및 현장 이관 지원 |
+
+<details>
+<summary><b>파싱 및 데이터 이관 구조</b></summary>
+
+```mermaid
+flowchart TD
+    A["구형 FIX"] --> C["구조체 파싱"]
+    B["신형 FIX"] --> C
+    C --> D["전체 경로 및 자료형 비교"]
+    D --> E["선택적 값 이관"]
+    E --> F["변환 데이터 검증"]
+    F --> G["FIX"]
+    F --> H["Audit CSV"]
+```
+
+구형과 신형 프로그램은 구조체 배치, 자료형 및 신규 필드 구성이 다를 수 있기 때문에 기존 파일 전체를 복사하지 않았습니다.
+
+중첩 구조체를 Stack 기반으로 파싱하고 전체 필드 경로와 자료형을 비교합니다. 신형 데이터를 구조 기준으로 사용하고 호환 가능한 기존 설정값만 반영하도록 구현했습니다.
+
+</details>
+
+<details>
+<summary><b>데이터 보호 및 정합성 검증</b></summary>
+
+| 데이터 유형 | 처리 방식 |
+|---|---|
+| 호환 데이터 | 기존 설정값 이관 |
+| 신형 전용 데이터 | 신형 구조 및 설정 유지 |
+| 하드웨어 매핑 및 보호 영역 | 신형 구성 보존 |
+| 원본 파일 | 수정 및 덮어쓰기 방지 |
+
+신형 FIX의 전체 라인을 다시 작성하지 않고 변경 대상 값만 교체하여 기존 구조를 보존했습니다.
+
+변환된 파일과 신형 FIX의 정렬된 필드 경로 및 자료형 집합을 비교하고 불일치 시 결과 생성을 중단하도록 구성했습니다.
+
+Audit CSV에는 변경 전후 값과 변경·유지·제외 사유를 기록합니다.
+
+4,951개는 실제 변경 성공 수량이 아닌 샘플의 구조적 일치 필드 기대값입니다.
+
+</details>
+
+<details>
+<summary><b>현장 적용 및 업무 처리 개선</b></summary>
+
+구형 모니터 교체 이후 발생한 설정 데이터 호환 문제와 저장 영역 문제를 분리하여 분석했습니다.
+
+저장 영역 정상화 및 설정 데이터 재구성 이후 반복 재부팅을 통해 초기 알람이 정리되는 것을 확인했습니다.
+
+| 기존 처리 방식 | 개선 처리 방식 |
+|---|---|
+| 파일 확보 | 파일 확보 |
+| 구조 및 필드 수동 비교 | 구조 자동 비교 |
+| 설정값 개별 반영 | 호환 데이터 자동 이관 |
+| 변경 내역 개별 확인 | Audit CSV 기반 확인 |
+| 실장비 검증 | 실장비 검증 |
+
+자동 이관 제외 항목 및 장비 사양 일치 여부는 별도로 검증합니다. 최종 생산 검증은 후속 확인 대상으로 구분했습니다.
+
+</details>
+
 
 ---
 
-## [Woojin_works](https://github.com/whan1569/Woojin_works)
+## 02. GMT Labs | 데이터 엔지니어링 및 서비스 운영
 
-산업 장비 제어 과정에서 발생한 PLC/C 기반 제어 로직, I/O 매핑, 상태 전이, 출력 제어, 통신 인터페이스, 현장 디버깅, 버전 관리 이슈를 기록한 실무 저장소입니다.
+금융 데이터 수집, 저장, 정제, 분석, 실시간 모니터링 및 서비스 운영 시스템.
 
-**핵심 성격**
+[운영 서비스 — gmt-labs.com](https://gmt-labs.com)
 
-* B&R PLC / Automation Studio 기반 장비 제어 기록
-* C 기반 사출기 제어 로직 분석 및 수정
-* I/O 매핑, 출력 조건, 상태 전이 로직 정리
-* MHC Interface / InterfaceCyclic 관련 로직 분석
-* SVN 유지보수, 신규 분기 관리, 라이브러리 범위 정리
-* 현장 테스트 및 수정 보고서성 문서 정리
+| 제품 | 구현 영역 |
+|---|---|
+| GMT Discovery | 글로벌 기업 데이터 수집 및 분석 |
+| GMT Hunt | 주식 시계열 처리 및 실시간 관측 |
+| GMT Macro Hunt | 국가별 거시 데이터 및 환율 분석 |
+| GMT Crypto Discovery | 가상자산 데이터 비교 분석 |
+| GMT Crypto Hunt | 현물·파생상품 실시간 모니터링 |
+| GMT Hub | 회원·인증·결제·라이선스·배포 |
 
-**상태**
-실무 사용 / 현장 대응 기록 / 계속 누적 중
+### 주요 구현 성과
 
----
+| 측정 항목 | 결과 |
+|---|---|
+| 글로벌 주식 수집 대상 | 16,676종목 |
+| 거시 데이터 통합 범위 | 31개국 · 21통화 |
+| 프로그램 구조 재편 | Python 모듈 141개 |
+| JSON 전체 파싱 | 2회 → 1회 |
+| 100종목 UI 처리 p95 | 20.95ms (오프라인) |
+| 평가 연산 및 저장 | 24,000건 / 19.37초 (메모리 DB) |
+| Hunt 자동화 테스트 | 기존 테스트 120개 통과 |
+| 주식 가중치 검증 | 63,816봉 |
+| 환율 파라미터 검증 | 112,841봉 · 525개 조합 |
 
-## [Coin](https://github.com/whan1569/Coin)
+<details>
+<summary><b>2.1. 전체 시스템 아키텍처</b></summary>
 
-바이낸스 선물 시장의 롱숏 비율, 포지션 비율, 미결제약정, 펀딩비 등을 수집하고 시각화하기 위한 개인 시장 분석 도구입니다.
+```mermaid
+flowchart TD
+    A["외부 금융 데이터 공급처"] --> B["REST · WebSocket · Scheduler"]
+    subgraph Local["Local Environment"]
+        B --> C["수집 · 정제 · 검증"]
+        C --> D["Parquet · SQLite · JSON"]
+        D --> E["제품별 분석 엔진"]
+        E --> F["PySide6 · QPainter · Plotly"]
+    end
+    F <-->|"인증 · 권한 · 배포"| G["GMT Hub API"]
+    G --> H["PostgreSQL"]
+    I["React Web Client"] --> G
+```
 
-**핵심 성격**
+사용자 PC에서 수행할 수 있는 금융 데이터 처리와 중앙에서 관리해야 하는 서비스 기능을 구분했습니다. 로컬은 수집·정제·저장·분석·시각화, 중앙은 회원·결제·라이선스·배포를 담당합니다.
 
-* Binance API 기반 시장 데이터 수집
-* Long/Short Ratio, Top Account Ratio, Top Position Ratio 분석
-* Open Interest, Funding Rate 기반 과열 구간 관찰
-* Streamlit 기반 실시간/히스토리 뷰어 구성
-* 개인 매매 판단 보조용 데이터 구조 실험
+기존 데이터 형식과 분석 수식을 유지하면서 Python 모듈 141개를 재편했습니다.
 
-**상태**
-실제 사용 중 / 시장 관찰 도구 / 계속 개선 중
+| 계층 | 역할 |
+|---|---|
+| Core | 도메인 데이터 및 분석 연산 |
+| Application | 수집 작업 조율 및 서비스 |
+| Infrastructure | 외부 API, 데이터 저장, 인증 |
+| Desktop | UI, Worker 및 사용자 입력 |
 
----
+</details>
 
-## [fund_data_collector](https://github.com/whan1569/fund_data_collector)
+<details>
+<summary><b>2.2. 데이터 수집 및 처리 파이프라인</b></summary>
 
-주식, 원자재, 채권, 외환, 암호화폐, 부동산 등 여러 자산군 데이터를 수집하고 저장하기 위한 개인 데이터 파이프라인입니다.
+```mermaid
+flowchart TD
+    A["Universe 선정"] --> B["데이터 수집"]
+    B --> C["Mapping · 정제"]
+    C --> D["품질 및 적격성 검증"]
+    D --> E["분석 데이터 저장"]
+    E --> F["검증 결과 발행"]
+```
 
-**핵심 성격**
+| 국가 | 수집 대상 |
+|---|---:|
+| 홍콩 | 5,544종목 |
+| 일본 | 3,810종목 |
+| 중국 | 7,322종목 |
+| 합계 | 16,676종목 |
 
-* 자산군별 fetch 모듈 분리
-* Parquet 기반 데이터 저장
-* 수집 상태 추적
-* 로그 및 리포트 구조
-* 재시작 가능한 데이터 수집 흐름
-* 여러 금융/거시 데이터 소스를 하나의 수집 구조로 통합
+외부 API 호출 제한과 이전 데이터 재사용을 고려해 전체 대상을 한 번에 실행 작업으로 등록하지 않고 현재 처리하는 Batch만 Future로 관리했습니다.
 
-**상태**
-개인 데이터 인프라 / 수집 구조화 / 사용 및 개선 가능
+- 기본 100종목 Batch / 2 Worker, 사용자 환경에 따라 조절
+- 수집 완료 데이터 즉시 저장 및 작업 참조 해제
+- API 요청 실패와 정상적인 데이터 부재 구분
+- 수집 상태, 스키마와 이전 수집 결과를 확인해 필요한 데이터만 재수집
+- 인증 및 호출 제한 오류 발생 시 Worker 요청 조정
 
----
+</details>
 
-## [UN_Comtrade_Collector](https://github.com/whan1569/UN_Comtrade_Collector)
+<details>
+<summary><b>2.3. 데이터 저장 아키텍처</b></summary>
 
-UN Comtrade API를 활용해 국가, HS Code, 운송 방식 기준의 수출입 데이터를 수집하고 분석하기 위한 프로젝트입니다.
+| 저장 방식 | 적용 영역 | 선택 근거 |
+|---|---|---|
+| PostgreSQL | 중앙 서비스 | 다중 사용자, 트랜잭션 및 정합성 |
+| SQLite | 로컬 시계열·포트폴리오·설정 | 개별 조회·변경 및 독립 실행 |
+| Parquet | 금융 분석 데이터 | 컬럼 조회, 압축 및 대량 분석 |
+| JSON | 원천 데이터 및 구성 | 원본 보존, 재처리 |
+| CSV | 외부 데이터 및 산출물 | 독립적인 확인 및 호환성 |
 
-**핵심 성격**
+전체 시장의 동일 재무 항목을 읽고 계산할 때는 Parquet를 사용하고 개별 데이터 조회 및 변경에는 SQLite를 사용했습니다.
 
-* 국가 기준 무역 데이터 수집
-* HS Code 기준 수출입 데이터 수집
-* 운송 방식별 데이터 수집
-* 수집 완료 기간 스킵 구조
-* CSV 캐싱
-* API 제한 대응 구조
-* 무역 금액, 수량, 단가, 항공/해상 비율 분석
-* Streamlit 기반 대시보드 구성
+대량 데이터 조회에서는 50,000행 단위 Chunk 처리, 조건 Filter 및 조회 결과 재사용을 적용했습니다.
 
-**사용 목적**
-해외 유통 아이템 검토, 국가별 수출입 흐름 확인, HS Code 기반 시장 규모 파악, 운송 방식별 단가와 물량 비교를 위해 실제로 사용하고 있습니다.
-단순 수집기가 아니라, 아이템 검토 과정에서 데이터 기반 1차 필터링 도구로 활용합니다.
+</details>
 
-**상태**
-실제 사용 중 / 무역 데이터 수집·분석 도구
+<details>
+<summary><b>2.4. 데이터 정제 및 품질 관리</b></summary>
+
+기업별 재무 데이터의 제공 항목, 기간 및 단위가 달라 원천 데이터를 그대로 분석에 사용하지 않았습니다.
+
+- 재무 항목 Mapping, 통화 및 단위 통일
+- 재무 기간 구분
+- 결측값과 실제 0 구분
+- 중복 제거, 출처 및 유효성 확인
+
+일정 기간 누적되는 손익 데이터와 특정 시점의 상태를 나타내는 재무상태 데이터를 구분했습니다. 최근 4분기 데이터가 모두 확보된 경우 TTM을 계산하고, 부족한 경우 공급처 TTM 및 최근 연간 데이터를 확인합니다.
+
+7개 품질 기준, 0~100 품질 점수, A~D 품질 등급을 통해 분석 대상과 제외 대상을 구분했습니다.
+
+동일한 원천 JSON의 해석 결과를 재사용하도록 변경하여 전체 파싱을 2회에서 1회로 줄였습니다. 파싱 횟수 기준 50% 감소이며 전체 처리시간 감소율은 아닙니다.
+
+</details>
+
+<details>
+<summary><b>2.5. 데이터 정합성, 스냅샷 및 복구</b></summary>
+
+```mermaid
+flowchart TD
+    A["현재 데이터 V1"] --> B["기존 분석 유지"]
+    C["신규 데이터 처리"] --> D["Working Dataset V2"]
+    D --> E{"데이터 검증"}
+    E -->|"통과"| F["CURRENT 전환"]
+    E -->|"실패"| A
+    F --> G["V2 발행"]
+```
+
+기존 운영 데이터를 직접 변경하면 중간 결과가 조회될 수 있어 기존 데이터와 신규 생성 데이터를 별도 세대로 관리했습니다. 필수 컬럼, 스키마, 유효 종목 및 분석 결과를 검증한 뒤 현재 데이터 참조를 변경합니다.
+
+### Migration & Recovery
+
+- SHA-256 기반 파일 확인 및 SQLite 데이터·스키마 비교
+- 이관 대상 및 기존 데이터 상태 기록
+- 검증된 Stage 생성 및 원본 보존
+- Atomic Replace 및 작업 중단 이후 복구
+- 업데이트 시 사용자 데이터와 설정 유지
+
+</details>
+
+<details>
+<summary><b>2.6. 공용 데이터베이스 및 상태 관리</b></summary>
+
+Discovery와 Hunt가 공용 로컬 데이터 영역을 활용하도록 변경하고 제품별 분석 데이터와 사용자 공용 데이터를 구분했습니다.
+
+- 공용 포트폴리오, 종목 식별 및 메타데이터
+- 기준통화 및 사용자 환경 설정
+- 개별 프로그램의 분석 및 시계열 데이터
+- 기존 저장 구조에서 공용 구조로의 마이그레이션
+
+SQLite WAL 및 트랜잭션을 활용한 프로그램 간 동시 조회·변경 상황을 검증했습니다. 각 프로그램은 독립적으로 실행할 수 있으며 공용 데이터 구조가 없는 환경에서는 필요한 구조를 생성합니다.
+
+</details>
+
+<details>
+<summary><b>2.7. 실시간 스트림 처리 및 비동기 실행</b></summary>
+
+| 데이터 | 처리 방식 |
+|---|---|
+| 현재가 | 최신 상태 중심 갱신 |
+| 확정 OHLCV | 시간 순서 및 확정 상태 보존 |
+| 분석 결과 | Worker에서 연산 |
+| 사용자 화면 | 변경 데이터 중심 갱신 |
+
+반복적으로 유입되는 현재가 이벤트는 Coalescing을 통해 불필요한 UI 처리를 줄이고 확정 봉은 CandleBatch 단위로 순서를 유지했습니다.
+
+```mermaid
+flowchart TD
+    A["REST · WebSocket"] --> B["현재가 이벤트"]
+    A --> C["확정 Candle"]
+    B --> D["Coalescing"]
+    C --> E["CandleBatch"]
+    D --> F["분석 및 상태 관리"]
+    E --> F
+    F --> G["UI Model 갱신"]
+```
+
+데이터 수집, 연산, 화면 실행 영역을 분리하고 외부 데이터 수신 실패와 정상적인 분석 결과를 구분하도록 구성했습니다.
+
+</details>
+
+<details>
+<summary><b>2.8. 이종 금융 데이터 통합 및 정규화</b></summary>
+
+### Macro
+
+국가와 통화가 일대일로 대응하지 않는 경우를 고려해 국가 데이터와 통화 데이터를 구분했습니다.
+
+- 31개국 거시 데이터 · 21개 통화
+- 국가별 금리 및 경제 데이터
+- 동일 기준통화 기반 환율 비교
+- 서로 다른 시간축 및 데이터 제공 주기 처리
+
+환율 방향을 반전할 때는 종가뿐 아니라 OHLC 전체의 변환 관계를 고려했습니다.
+
+### Crypto
+
+- 현물·파생상품 데이터 독립 수집
+- UTC 기준 시계열 정렬
+- 거래대금 기반 체결 압력 계산
+- 거래대금 가중 및 균등 가중 방식 분리
+- 기간별 유효 관측값 집계 및 Coverage 관리
+
+체결 압력은 거래 방향에 따른 관측 지표이며 실제 순자금 유입액과 구분합니다.
+
+</details>
+
+<details>
+<summary><b>2.9. 분석 엔진 및 점수 계산 구조</b></summary>
+
+### Discovery
+
+| Value Model | Weight |
+|---|---:|
+| Earnings Yield | 35% |
+| FCF Yield | 30% |
+| PBR | 20% |
+| PSR | 15% |
+
+| Stability Model | Weight |
+|---|---:|
+| 부채 안정성 | 30% |
+| 현금흐름 | 25% |
+| 유동성 | 20% |
+| 이자보상능력 | 15% |
+| ROA | 10% |
+
+결측값을 0점으로 처리하지 않고 실제로 확보된 유효 지표의 가중치를 재정규화합니다. 가치 모델은 최소 2개, 건전성 모델은 최소 3개 유효 지표를 기준으로 계산합니다.
+
+### Hunt
+
+- WAVE: 가격 및 거래량 기반 관측
+- Aurora: 변동성과 경계 거리 기반 관측
+- 시간봉별 독립 상태 관리
+- 종목별 파라미터 Override
+- 공통 기준값 및 사용자별 설정
+- 상태 변화에 따른 알림
+
+점수는 시장 상태를 비교하는 관측 지표이며 예측 확률이나 매매 수익률을 의미하지 않습니다.
+
+</details>
+
+<details>
+<summary><b>2.10. 분석 모델 및 파라미터 검증</b></summary>
+
+### STOCK — 가중치 후보 검증
+
+20종목의 63,816개 봉으로 17개 구성을 비교했습니다. 시간순 Train / Tune / Test 분리, 제약 로지스틱 학습 및 L2 정규화를 적용했습니다.
+
+| 방향 | 전체 구간 | 선별 구간 | AUC |
+|---|---:|---:|---:|
+| BUY | 57.9% | 65.7% | 0.512 |
+| SELL | 59.5% | 69.8% | 0.514 |
+
+1 ATR 유리한 가격 움직임 관측 비율을 비교한 결과입니다. 선별 구간 비율은 높아졌으나 AUC는 독립적인 예측 모델로 사용하기에 충분하지 않았습니다. 초기 가중치 후보 평가에 활용했습니다.
+
+### MACRO — 파라미터 검증
+
+실제 환율 데이터 112,841봉, 가중치 및 정규화 배율 525개 조합 비교.
+
+| 시간봉 | 기존 IC | 후보 IC |
+|---|---:|---:|
+| 1시간봉 | 0.05714 | 0.04984 |
+| 일봉 | 0.01686 | 0.03811 |
+
+사전 개선 조건을 충족하지 못해 기존 기본값을 유지했습니다.
+
+[STOCK 연구 기록](https://github.com/whan1569/Engineering-Showcase/blob/main/docs/GMT_STOCK_HUNT_ML_검증.md) · [MACRO 연구 기록](https://github.com/whan1569/Engineering-Showcase/blob/main/docs/GMT_MACRO_HUNT_FX_검증.md)
+
+</details>
+
+<details>
+<summary><b>2.11. 렌더링 및 처리 성능 최적화</b></summary>
+
+전체 시장 분포에는 Plotly, 반복 갱신되는 실시간 관측 화면에는 PySide6 및 QPainter를 사용했습니다.
+
+- 분석 Worker와 UI 실행 영역 분리
+- 연산 결과 캐싱 및 UI Model 기반 상태 전달
+- 변경된 행 및 영역 갱신
+- QPainter 기반 차트·다각형 렌더링
+
+| 측정 항목 | 10종목 | 50종목 | 100종목 |
+|---|---:|---:|---:|
+| 초기 처리 | 0.64초 | 2.98초 | 5.98초 |
+| 연산·캐시 p95 | 24.61ms | 19.54ms | 23.59ms |
+| UI 처리 p95 | 22.96ms | 20.55ms | 20.95ms |
+| Python Peak Memory | 4.26MiB | 19.05MiB | 37.65MiB |
+| 평가 저장 건수 | 2,400 | 12,000 | 24,000 |
+| 평가 연산 및 저장 | 2.04초 | 10.81초 | 19.37초 |
+
+Linux / Python 3.12 / Qt Offscreen, 종목별 모의 입력 240개 확정 봉 및 3개 시간봉. 평가 연산·저장은 메모리 DB 기준입니다.
+
+Hunt 자동화 테스트 120개 통과는 기존 기록입니다. 실제 외부 API 수신 및 Windows 배포 환경 성능과 구분한 오프라인 검증입니다.
+
+</details>
+
+<details>
+<summary><b>2.12. GMT Hub — 중앙 서비스 및 결제 시스템</b></summary>
+
+**React · TypeScript · FastAPI · SQLAlchemy · Alembic · PostgreSQL**
+
+```mermaid
+flowchart TD
+    A["Web Client"] --> C["HTTPS"]
+    B["Desktop Client"] --> C
+    C --> D["FastAPI"]
+    D --> E["인증 · 상품 · 라이선스"]
+    D --> F["결제 · 정기과금"]
+    D --> G["배포 관리"]
+    E --> H["PostgreSQL"]
+    F --> H
+    F --> I["PortOne · KCP"]
+```
+
+회원가입 및 로그인, JWT 인증, 상품별 라이선스 및 기기 관리, 구독 상태와 프로그램 이용 권한 연동, 관리자 WebAuthn 인증을 구성했습니다.
+
+외부 결제에서 처리가 완료되었지만 서버에서 응답을 받지 못하는 경우를 고려하여 결제 실패와 결과 미확인 상태를 구분했습니다.
+
+| 구현 구조 | 목적 |
+|---|---|
+| Idempotency Key | 중복 요청 처리 방지 |
+| Row Lock | 동일 데이터의 동시 변경 제어 |
+| SKIP LOCKED | 과금 Worker 간 작업 충돌 방지 |
+| Reconciliation | 외부 결제 결과와 내부 기록 대조 |
+| Audit Log | 결제 및 상태 변경 기록 |
+
+SQLAlchemy와 Alembic으로 데이터 모델 및 스키마 변경 이력을 관리하고 SQLite 개발 환경과 PostgreSQL 서비스 구성을 구분했습니다.
+
+</details>
+
+<details>
+<summary><b>2.13. 서버 인프라, 설치 및 배포</b></summary>
+
+### 서버 환경
+
+- Ubuntu 기반 서비스 환경
+- HTTPS 및 Cloudflare 연결
+- React / TypeScript 웹 서비스
+- FastAPI 및 Uvicorn API
+- 정기 과금 Worker, 데이터베이스 및 설치파일 관리
+
+### Desktop Distribution
+
+PyInstaller와 Inno Setup을 활용해 프로그램별 독립 설치 및 실행 환경을 구성했습니다.
+
+- 제품 식별 코드 및 배포 버전 분리
+- 프로그램별 설치파일, 라이선스 및 기기 확인
+- 업데이트 버전 확인
+- 기존 사용자 데이터 및 설정 유지
+- 업데이트 이전 데이터 백업 및 복구
 
 </details>
 
 ---
 
+## 03. 기타 개발 프로젝트
+
+### RoboSketch | 로봇 시퀀스 편집 및 제어 코드 생성
+
+**Python · PySide6 · JSON · Node Graph · INFORM III**
+
+로봇 동작, 실행 조건 및 리소스를 시각적으로 구성하고 제어기별 코드로 변환하는 프로그램.
+
 <details>
-<summary><strong>2. 완성 후 사용 보류</strong></summary>
+<summary><b>시스템 구성 및 구현 결과</b></summary>
 
-<br>
+```mermaid
+flowchart TD
+    A["Sequence Editor"] --> C["Project Domain Model"]
+    B["Resources"] --> C
+    C --> D["Diagnostics"]
+    C --> E["JSON Storage"]
+    D --> F["Controller Adapter"]
+    F --> G["코드 · 티칭 · 매핑 문서"]
+```
 
-핵심 기능은 구현했거나 실제 사용 경험이 있지만, 현재는 운영하지 않거나 우선순위에서 내려둔 프로젝트입니다.
-보류 이유는 단순 실패가 아니라 운영 비용, 데이터 확보, 시장성, 관리 부담, 외부 환경 변화, 우선순위 판단에 가깝습니다.
+| 구성 요소 | 역할 |
+|---|---|
+| Node / Edge | 동작 및 실행 순서 |
+| Job | 독립 실행 단위 |
+| Signal / Variable | 입출력 및 조건 |
+| Position | 티칭 위치 참조 |
+| Controller Profile | 제어기별 생성 기준 |
+| Adapter | 제어 명령 변환 |
 
----
+첫 번째 Adapter는 Yaskawa YRC1000 / INFORM III입니다. 실제 장비 좌표를 임의로 생성하지 않고 현장에서 티칭할 위치 참조로 관리합니다.
 
-## [TradingBot](https://github.com/whan1569/TradingBot)
+Node 편집, 프로젝트 JSON 저장·복원, 리소스 매핑, 진단, JBI 및 티칭 시트·매핑표 생성, GitHub Actions Windows 빌드 구성을 구현했습니다.
 
-거래 전략, 실행, 거래소 인터페이스, 리스크 관리, 테스트/실거래 모드를 분리한 트레이딩 시스템 구조 실험입니다.
-
-**핵심 성격**
-
-* exchange / execution / strategy / config / model / dashboard / test 모듈 분리
-* Binance API 기반 워크플로우 구성
-* 전략과 실행 계층 분리
-* 리스크 관리 구조 검토
-* 테스트 모드와 실거래 모드 분리
-* 자동매매 시스템의 구조적 안정성 검토
-
-**보류 이유**
-거래 시스템의 구조와 모듈 분리는 구현했지만, 실거래 자동화는 리스크 관리, 예외 상황 대응, API 제한, 주문 실패 처리, 자금 관리 검증이 충분히 확보되어야 한다고 판단했습니다.
-현재는 실거래 도구로 사용하기보다는 트레이딩 시스템 구조를 검토한 완성형 실험 프로젝트로 보관하고 있습니다.
-
-**상태**
-완성형 트레이딩 시스템 구조 실험 / 실거래 사용 보류
-
----
-
-## [Nasdaq_crawler](https://github.com/whan1569/Nasdaq_crawler)
-
-NASDAQ 티커와 미국 주식, ETF, 주요 지수 데이터를 수집하고 CSV 및 차트 뷰어로 확인하기 위한 Python 기반 시장 데이터 수집 도구입니다.
-
-**핵심 성격**
-
-* NASDAQ 종목 및 ETF 데이터 수집
-* 주요 지수 데이터 수집
-* Yahoo Finance 기반 가격 데이터 수집 흐름 구성
-* CSV 기반 저장 구조
-* HTML 기반 차트 뷰어 실험
-* 이후 분석, 백테스팅, 시장 관찰에 활용 가능한 데이터 수집 기반 구성
-
-**보류 이유**
-미국 주식 시장 데이터 수집과 시각화 구조는 구성했지만, 현재는 실시간 운용보다는 다른 시장 분석 도구와 개인 데이터 파이프라인을 우선 사용하고 있습니다.
-또한 Yahoo Finance 응답 형식이나 데이터 제공 방식이 변경될 수 있어, 실제 재사용 시에는 수집 경로와 저장 구조를 다시 확인해야 합니다.
-
-**상태**
-시장 데이터 수집 도구 / 완성 후 사용 보류
-
----
-
-## [TOPIK](https://github.com/whan1569/TOPIK)
-
-TOPIK 시험의 문제 번호별 고정 출제 유형을 활용해, 초기 사용자 데이터가 부족한 상황에서도 동작 가능한 규칙 기반 학습 추천 구조를 실험한 프로젝트입니다.
-
-**핵심 성격**
-
-* 모의시험 응시 기능
-* 정답/오답 판별
-* 문제 번호 기반 유형 분류
-* 사용자별 오답 기록 저장
-* 취약 유형 분석
-* 동일/유사 유형 문제 재노출 흐름 설계
-* Cold Start 상황에서 규칙 기반 추천 가능성 검토
-
-**보류 이유**
-핵심 추천 구조는 구현했지만, 실제 서비스화를 위해서는 문제 데이터 확보, UI 개선, 사용자 관리, 보안, 운영 비용이 추가로 필요하다고 판단했습니다.
-
-**상태**
-교육 서비스 프로토타입 / 완성 후 운영 보류
-
----
-
-## [team3_web / VODiscovery](https://github.com/whan1569/team3_web)
-
-LG헬로비전 DX DATA 교육 과정에서 실제 VOD 데이터를 활용해 맞춤형 추천 플랫폼을 구현한 팀 프로젝트입니다.
-
-**핵심 성격**
-
-* React/Vite 기반 프론트엔드
-* Node.js/Express/MySQL 기반 백엔드
-* JWT 인증 구조
-* 사용자 시청 이력 기반 장르 통계
-* 시청 패턴 분석 API
-* 콘텐츠 임베딩과 VectorDB 기반 추천 전략
-* AWS 배포 및 시연
-
-**보류 이유**
-교육 과정 산출물로 시연까지 완료했지만, 실제 운영 서비스가 목적은 아니었기 때문에 현재는 산출물 형태로 보관하고 있습니다.
-
-**상태**
-교육 과정 산출물 / 시연 완료 / 운영 보류
-
----
-
-## [StepTrace_Android](https://github.com/whan1569/StepTrace_Android)
-
-Android 디바이스의 센서 데이터를 수집하고 기록하는 구조를 실험하기 위한 만보기/위치 기록 앱입니다.
-
-**핵심 성격**
-
-* Android Step Counter 센서 활용
-* SensorManager / SensorEventListener 기반 센서 이벤트 처리
-* Activity 생명주기에 따른 센서 리스너 등록/해제
-* 일정 걸음 수마다 GPS 위치 정보 기록
-* JSON 형태 데이터 저장 구조
-* 권한, null 처리, 백그라운드 동작 등 디바이스 앱 고려 요소 정리
-
-**보류 이유**
-센서 처리와 위치 기록 구조는 구현했지만, 단독 서비스로 확장할 목적은 없었기 때문에 Android 센서 구조 학습 및 증빙 프로젝트로 보관하고 있습니다.
-
-**상태**
-소형 완성형 Android 앱 / 사용 보류
-
----
-
-## [Item_listup](https://github.com/whan1569/Item_listup)
-
-해외 유통 아이템 검토 과정에서 상품명, 검색어, 브랜드, 카테고리, 속성 정보를 수집하고 정규화하기 위해 만든 데이터 정제 도구입니다.
-
-**핵심 성격**
-
-* 웹 기반 상품명 및 검색어 수집
-* 검색어 정규화
-* 노이즈 제거
-* 상품명, 브랜드, 카테고리, 성분, 속성 분류
-* CSV 출력 구조 구성
-* 해외 유통 아이템 후보군 검토에 실제 활용
-* UN Comtrade 기반 수출입 데이터 분석 전, 아이템 후보를 구조화하기 위한 전처리 도구로 사용
-
-**보류 이유**
-해외 유통 아이템 검토 과정에서 실제로 사용했지만, 현재는 UN_Comtrade_Collector 중심의 무역 데이터 분석 도구를 우선 사용하고 있어 별도 도구로는 보관 중입니다.
-
-**상태**
-실사용 완료 / 완성형 데이터 정제 도구 / 현재 사용 보류
-
----
-
-## [nara](https://github.com/whan1569/nara)
-
-나라장터 입찰 데이터를 자동화와 OCR을 통해 수집하고 구조화하기 위한 프로젝트입니다.
-
-**핵심 성격**
-
-* Selenium 기반 브라우저 자동화
-* PyAutoGUI 기반 화면 자동화
-* Google Vision OCR 기반 이미지 텍스트 추출
-* 입찰 관련 비정형 데이터 구조화
-* MySQL 저장 구조
-* 수동 탐색이 필요한 데이터를 자동화 흐름으로 전환
-* 공공조달 사이트에서 필요한 정보를 반복 수집하기 위한 자동화 구조 검토
-
-**보류 이유**
-자동화와 OCR 기반 데이터 추출 구조는 구성했지만, 나라장터 사이트 구조가 변경되면서 기존 자동화 흐름의 유지보수가 필요해졌습니다.
-현재는 사이트 구조 변경에 대응하기 전까지 사용을 보류하고 있습니다.
-
-**상태**
-실사용 목적 자동화 도구 / 외부 사이트 구조 변경으로 사용 보류
+실제 로봇 구동 검증은 별도로 필요합니다.
 
 </details>
 
----
+
+### NCForge | STL 형상 처리 및 CAM 역설계
+
+**Python · Mesh Processing · NC Parsing · Spatial Analysis**
+
+기존 NC의 공정 구조를 분석하고 형상 기반 좌표 생성 결과를 정량적으로 검증하는 개발 프로젝트.
 
 <details>
-<summary><strong>3. 한계 확인 후 중단</strong></summary>
+<summary><b>NC 구조 분석 및 형상 처리 알고리즘</b></summary>
 
-<br>
+| 분석 항목 | 데이터 규모 |
+|---|---:|
+| STL Triangle | 13,464 |
+| Unique Vertex | 6,732 |
+| NC 이동 좌표 | 약 30,825 |
 
-기술적으로 가능성은 검토했지만, 성능, 비용, 유지보수성, 데이터 확보, 실사용 효율의 한계를 확인하고 중단한 프로젝트입니다.
+형상과 직접 관계없는 반복 공정과 형상 의존 공정을 구분했습니다. 기존 NC의 공정별 분해·재조립 결과가 원본과 바이트 단위로 일치하는 것을 확인했습니다.
 
----
+형상과 공구의 공간 관계를 기반으로 경로 생성 결과를 검증했습니다.
 
-## [VisionDrive_Risk](https://github.com/whan1569/VisionDrive_Risk)
+| 측정 항목 | 기존 NC | 생성 NC |
+|---|---:|---:|
+| 가공 Pass | 47 | 34 |
+| 비교 좌표 | 3,951 | 10,539 |
 
-모바일 카메라와 Optical Flow 기반 움직임 분석을 활용해 사고 전조 판단이 가능한지 검토한 프로젝트입니다.
+| 오차 지표 | 결과 |
+|---|---:|
+| Mean Symmetric Error | 2.319mm |
+| Mean Hausdorff Distance | 6.435mm |
 
-**핵심 성격**
-
-* 카메라 영상 기반 사고 전조 판단 가능성 검토
-* Optical Flow 기반 시각적 이동 흐름 분석
-* Expo / React Native 환경에서 카메라 앱 연결
-* 모바일 센서 활용 가능성 확인
-* 고성능 비전 모델 대비 직접 구현의 비용과 효율 검토
-* 기술적으로 가능한 영역과 비용 대비 보류할 영역 구분
-
-**중단 이유**
-기술 가능성은 확인했지만, 직접 Optical Flow 기반으로 사고 전조를 판단하는 방식은 고성능 비전 모델 대비 효율이 낮고, 실제 서비스화에는 하드웨어 성능, 카메라 환경, 비용 문제가 크다고 판단했습니다.
-
-**상태**
-기술 검토 완료 / 한계 확인 후 중단
-
----
-
-## [AutoBid_Bot](https://github.com/whan1569/AutoBid_Bot)
-
-상품 군집화, CTR/CVR 분석, 동적 입찰가 조정 구조를 활용해 광고비 최적화 시스템이 가능한지 검토한 프로젝트입니다.
-
-**핵심 성격**
-
-* 벡터DB 기반 유사 상품 군집화
-* 상품 카테고리, 용도, 물리적 형태, 소재, 가격대 기준 분류 구조 검토
-* CTR/CVR 기반 광고 성과 분석
-* 실시간 입찰가 조정 알고리즘 구조 검토
-* 백테스트 한계 정리
-* 실구현 설계 방향 정리
-* 광고비 최적화 전략 제안서 작성
-
-**중단 이유**
-입찰 최적화 구조 자체는 설계할 수 있었지만, 실제 광고 성과 데이터 확보, 충분한 백테스트 환경, 실시간 입찰 반영 권한이 없으면 검증력이 떨어진다고 판단했습니다.
-
-**상태**
-광고 입찰 구조 검토 / 한계 확인 후 중단
-
----
-
-## [insurance_blockchain](https://github.com/whan1569/insurance_blockchain)
-
-보험 서비스와 블록체인 구조를 결합할 수 있는지 검토한 컨셉형 프로젝트입니다.
-
-**핵심 성격**
-
-* 보험과 블록체인 구조 결합 아이디어 검토
-* 전체 서비스 구조 구상
-* 블록체인 적용 가능성 검토
-* 프로젝트 계획서 작성
-
-**중단 이유**
-블록체인 적용 자체보다 보험 데이터 신뢰성, 참여자 설계, 실제 운영 주체 확보가 더 중요한 문제라고 판단했습니다.
-
-**상태**
-컨셉 검토 / 한계 확인 후 보류
-
----
-
-## [National_Fiscal_Evaluation](https://github.com/whan1569/National_Fiscal_Evaluation)
-
-국가 재정과 거시경제 데이터를 활용한 평가 구조를 검토하기 위한 초기 실험입니다.
-
-**핵심 성격**
-
-* 국가 단위 재정 평가 아이디어
-* IMF 데이터 활용 검토
-* 파생 데이터 생성 검토
-* 거시경제 지표 기반 평가 구조 실험
-
-**중단 이유**
-아이디어는 가능했지만, 국가 재정 평가 모델은 단순 지표 조합만으로는 신뢰성 있는 판단이 어렵고, 해석 기준과 검증 체계가 더 중요하다고 판단했습니다.
-
-**상태**
-초기 아이디어 / 한계 확인 후 보류
-
----
-
-## [FairWay](https://github.com/whan1569/FairWay)
-
-웹/서비스 아이디어를 초기 형태로 검토한 기획형 프로토타입입니다.
-
-**핵심 성격**
-
-* 초기 서비스 아이디어 실험
-* 웹 기반 서비스 구조 검토
-* 요구사항 정의
-* 모델 조사 및 샘플 자료 정리
-
-**중단 이유**
-아이디어와 요구사항은 검토했지만, 실제 서비스로 이어가기 위한 차별성, 데이터 확보, 운영 구조가 부족하다고 판단했습니다.
-
-**상태**
-초기 아이디어 / 보류
-
----
-
-## [car_parts_scan](https://github.com/whan1569/car_parts_scan)
-
-YOLOv8 기반 자동차 부품 세그멘테이션 모델을 학습하고 결과를 추적하기 위한 프로젝트입니다.
-
-**핵심 성격**
-
-* 자동차 부품 데이터 기반 YOLOv8 세그멘테이션 실험
-* 반복 학습 및 epoch별 결과 추적
-* mAP, precision, loss 등 성능 지표 분석
-* GPU 확인
-* 모델 경량화 검토
-* 결과 비교 스크립트 구성
-
-**중단 이유**
-모델 학습 자체는 가능했지만, 포트폴리오 수준으로 끌어올리려면 데이터셋 품질, 라벨링 기준, 성능 비교표, 실패 케이스 분석이 더 필요하다고 판단했습니다.
-
-**상태**
-AI 비전 실험 / 추가 정리 전 보류
-
----
-
-## [car_parts_scan-AutoML-MLflow-](https://github.com/whan1569/car_parts_scan-AutoML-MLflow-)
-
-MLflow를 활용해 YOLO 학습 실험을 추적하고, 재현 가능한 모델 학습 워크플로우를 구성하기 위한 프로젝트입니다.
-
-**핵심 성격**
-
-* MLflow 기반 실험 기록
-* Optuna 기반 하이퍼파라미터 최적화 구조 검토
-* 파라미터, 메트릭, 아티팩트 관리
-* early stopping 관리
-* 반복 실험 결과 비교 구조 검토
-
-**중단 이유**
-실험 추적 구조는 의미가 있었지만, 실제 모델 개선 성과보다 실험 관리 구조에 무게가 쏠려 있어 현재는 AI 실험 자동화 기록으로 보류했습니다.
-
-**상태**
-AI 실험 추적 구조 검토 / 보류
+Voxel Pitch 0.05mm 기준 실험 결과입니다. 기존 CAM과 동등한 가공 정확도는 확보하지 못했으며 Simulator 통과 및 실장비 가공은 검증되지 않았습니다.
 
 </details>
 
----
+
+### UN Comtrade Collector | 무역 데이터 수집 및 분석
+
+**Python · REST API · Pandas · CSV · Streamlit · Plotly**
+
+국가별 무역 데이터를 수집하고 금액, 물량, 평균 단가 및 운송 방식의 관계를 분석하는 프로그램.
 
 <details>
-<summary><strong>4. 학습 / 구조 실험</strong></summary>
+<summary><b>데이터 수집 구조 및 분석 모델</b></summary>
 
-<br>
+```mermaid
+flowchart TD
+    A["UN Comtrade API"] --> B["Python Collector"]
+    B --> C["CSV Storage"]
+    C --> D["Pandas Aggregation"]
+    D --> E["Streamlit · Plotly"]
+```
 
-특정 기술, 프레임워크, API, 통신 방식, 데이터베이스, 센서 구조를 이해하기 위해 만든 프로젝트입니다.
+국가 및 HS Code 기준 월별 데이터 수집, 수입·수출 및 운송 방식 구분, 완료 기간 Skip, API 호출 제한 대응 및 CSV 캐싱을 구현했습니다. 수집과 분석을 분리해 저장 데이터 조회 시 외부 API를 다시 호출하지 않도록 구성했습니다.
 
----
+| 분석 데이터 | 활용 목적 |
+|---|---|
+| Trade Value | 거래 금액 및 시장 규모 |
+| Quantity | 거래 물량 |
+| USD / QTY | 평균 거래 단가 |
+| Period | 기간별 변화 |
+| Mode of Transport | 운송 구조 |
 
-## [ChatApp](https://github.com/whan1569/ChatApp)
-
-C# WinForms 환경에서 TCP/IP 기반 클라이언트-서버 채팅 구조를 학습하기 위한 프로젝트입니다.
-
-**핵심 성격**
-
-* 클라이언트-서버 소켓 통신
-* 다중 사용자 채팅 구조
-* 애플리케이션 레벨 네트워크 통신 학습
-* WinForms 기반 UI 구성
-
-**상태**
-학습용 네트워크 애플리케이션
-
----
-
-## [C--MySql-connect](https://github.com/whan1569/C--MySql-connect)
-
-C/C++ 환경에서 MySQL 연결, TCP 서버 구조, CMake 빌드 구성을 실험했지만, 최종적으로 안정적인 DB 연결까지는 완료하지 못한 학습 기록 저장소입니다.
-
-**핵심 성격**
-
-* C/C++ 기반 MySQL Connector 연결 시도
-* CMake 기반 외부 라이브러리 연결 실험
-* TCP 서버 구조와 소켓 프로그래밍 흐름 학습
-* 빌드 설정, 라이브러리 경로, DB 연결 오류 기록
-* C# 구현 방식과 C/C++ 구현 방식의 난이도 비교
-
-**상태**
-DB 연동 시도 / 실패 원인 기록 / 학습용 구조 실험
-
----
-
-## [aws_study](https://github.com/whan1569/aws_study)
-
-AWS 배포와 인프라 구성을 학습하기 위한 저장소입니다.
-
-**핵심 성격**
-
-* 클라우드 배포 학습
-* 인프라 구성 실습
-* 환경 설정 및 배포 흐름 정리
-* 교육 과정 및 개인 실습 기록
-
-**상태**
-학습 기록
-
----
-
-## [AI_training](https://github.com/whan1569/AI_training)
-
-AI / 머신러닝 모델 학습과 데이터 처리 실습을 기록하기 위한 노트북 저장소입니다.
-
-**핵심 성격**
-
-* 머신러닝 모델 학습 실습
-* 데이터 처리 실험
-* AI 학습 과정 기록
-* 노트북 기반 실험 정리
-
-**상태**
-학습 노트북
-
----
-
-## [Stock_charts](https://github.com/whan1569/Stock_charts)
-
-주식 시장 데이터를 시각화하고, 트리맵 및 각도 차트 등 표현 방식을 실험하기 위한 프로젝트입니다.
-
-**핵심 성격**
-
-* NASDAQ 주식/ETF 데이터 기반 시각화
-* 트리맵 차트 실험
-* 각도 차트 실험
-* 금융 데이터를 직관적으로 표현하는 방식 검토
-
-**상태**
-데이터 시각화 실험
-
----
-
-## [bitcoin](https://github.com/whan1569/bitcoin)
-
-암호화폐 시장 데이터를 분석하고 BTC 시장 흐름을 실험적으로 해석하기 위한 저장소입니다.
-
-**핵심 성격**
-
-* 암호화폐 시장 데이터 분석
-* BTC 가격 흐름 분석
-* 시장 데이터 기반 해석 실험
-* 트레이딩 관점의 데이터 관찰 기록
-
-**상태**
-시장 분석 실험
-
----
-
-## [SkinNote_OPS](https://github.com/whan1569/SkinNote_OPS)
-
-피부/제품 운영 서비스의 프론트엔드 구조와 UI 흐름을 실험한 프로젝트입니다.
-
-**핵심 성격**
-
-* TypeScript 기반 프론트엔드 구조
-* 서비스 UI 설계
-* 제품/운영 서비스 흐름 실험
-* 사용자 화면 및 운영 화면 구조 검토
-
-**상태**
-서비스 UI 프로토타입 / 구조 실험
+현재 물량과 이전 평균 단가를 기준으로 산출한 예상 물량을 비교해 거래 금액 변화가 물량 또는 단가에 얼마나 영향을 받았는지 확인합니다. 해외 시장 및 유통 상품 검토 과정에서 실제 활용하고 있습니다.
 
 </details>
 
----
+
+[Source Repository](https://github.com/whan1569/UN_Comtrade_Collector)
+
+### VODiscovery | 벡터 기반 콘텐츠 추천
+
+4인 팀 프로젝트 — PM 및 추천 알고리즘 개발 담당.
+
+**Python · SentenceTransformer · NumPy · MySQL · React · Node.js**
 
 <details>
-<summary><strong>5. 활동 / 실무 기록</strong></summary>
+<summary><b>개인 구현 영역 및 팀 서비스 구조</b></summary>
 
-<br>
+### 개인 담당
 
-코드보다 경험, 산출물, 현장 대응, 교육 과정, 문서화 기록이 중요한 저장소입니다.
+PM 및 개발 범위 관리, 추천 알고리즘 및 벡터 데이터 처리, 기술 도입 검토, 웹 개발 담당 팀원 기술지원, AWS·Docker 공동 구성.
 
----
+```mermaid
+flowchart TD
+    A["MySQL 콘텐츠 정보"] --> B["줄거리 · 감독 · 출연진"]
+    B --> C["SentenceTransformer"]
+    C --> D["Vector Storage"]
+    E["시청 콘텐츠"] --> F["Cosine Similarity"]
+    D --> F
+    F --> G["Top 5 추천 후보"]
+```
 
-## [Woojin_works](https://github.com/whan1569/Woojin_works)
+| 구현 항목 | 구성 |
+|---|---|
+| Embedding Model | all-MiniLM-L6-v2 |
+| 입력 데이터 | 줄거리 · 감독 · 출연진 |
+| 배치 저장 | 1,000건 단위 |
+| 벡터 식별 | asset_id |
+| 검색 방식 | Cosine Similarity |
+| 출력 | Top 5 유사 콘텐츠 |
 
-실제 업무 과정에서 발생한 장비 제어 이슈, 현장 대응, 코드 수정, 버전 관리, 외근 보고, 실무 문서화를 함께 기록한 저장소입니다.
+ChromaDB 기반 저장·검색 구조를 설계했으며 실제 추천 실험은 Pickle과 NumPy 기반입니다.
 
-**핵심 성격**
+### 팀 서비스
 
-* 산업 장비 제어 업무 기록
-* 현장 문제 대응 및 수정 과정 정리
-* PLC/C 기반 제어 로직 분석 기록
-* SVN, 라이브러리, 프로젝트 분기 관리 기록
-* 외근 대응 및 보고서성 문서 정리
-* 실무에서 발생한 문제를 이후 다시 꺼내보기 위한 아카이브
+React 사용자 화면, Express API, MySQL 데이터 관리, JWT 인증, TMDB API, AWS EC2 및 Docker.
 
-**상태**
-실무 활동 기록 / 현장 대응 아카이브
+최종 웹은 MySQL에 저장된 추천 결과를 조회하도록 구성했습니다. 팀원 2명이 웹 구현을 담당했고 본인은 PM과 추천 개발을 담당했습니다. AWS 배포 및 최종 시연은 공동으로 진행했습니다.
 
----
-
-## [Team3](https://github.com/whan1569/Team3)
-
-[team3_web](https://github.com/whan1569/team3_web) 프로젝트 구현 이전 단계에서 작성한 회의록, WBS, 프로젝트 계획서, 역할 분담, 아이디어 정리 자료를 보관한 팀 프로젝트 기획·협업 기록 저장소입니다.
-
-이 저장소는 실행 가능한 서비스 코드 저장소라기보다, 실제 구현 저장소인 [team3_web](https://github.com/whan1569/team3_web)으로 넘어가기 전 팀이 어떤 방식으로 문제를 정의하고, 역할을 나누고, 일정과 방향을 정리했는지 보여주는 활동 기록에 가깝습니다.
-
-**핵심 성격**
-
-* [team3_web](https://github.com/whan1569/team3_web) 구현 전 기획 자료
-* 회의 내용 및 논의 사항 기록
-* WBS 기반 일정 관리
-* 역할 분담 및 작업 범위 정리
-* 프로젝트 계획서 및 팀원별 조사 자료 보관
-* 실제 구현 저장소로 넘어가기 전의 사전 작업 기록
-* 팀 단위 협업 과정과 의사결정 흐름 기록
-
-**상태**
-교육 과정 기획·협업 기록 / [team3_web](https://github.com/whan1569/team3_web) 이전 단계 산출물
-
----
-
-## [college_career](https://github.com/whan1569/college_career)
-
-대학교, 교육 과정, 산학 실습, 포럼, 사회 경험, 프로젝트 경험을 정리한 활동 기록 저장소입니다.
-
-**핵심 성격**
-
-* 대학교 산학회사 실습 기록
-* Android + OpenCV 기반 차량 번호판 인식 프로젝트
-* 부산정보정책네트워크 포럼 참석 기록
-* 고등학교 재능기부 / 알고리즘 조교 경험
-* LG헬로비전 DX DATA 교육 이수 기록
-* 창업 및 가게 운영 경험 정리
-
-**상태**
-활동 기록 저장소
-
----
-
-## [whan1569](https://github.com/whan1569/whan1569)
-
-GitHub 프로필 README를 관리하는 저장소입니다.
-
-**핵심 성격**
-
-* 전체 프로젝트 아카이브 관리
-* 저장소 분류 기준 정리
-* 프로젝트 목적, 분야, 상태 정리
-* 자기소개서, 면접, 포트폴리오 문서에서 필요한 프로젝트를 꺼내기 위한 인덱스 역할
-
-**상태**
-프로필 관리 저장소
+ChromaDB 최종 운영 배치 및 벡터 실험 결과의 웹 DB 적재 연동은 확인 범위에 포함되지 않습니다.
 
 </details>
 
----
-
-# Tech Stack
-
-## Industrial / Embedded
-
-`C` `B&R PLC` `Automation Studio` `I/O Mapping` `Cyclic Control Logic` `SVN`
-
-## Data / Automation
-
-`Python` `Selenium` `PyAutoGUI` `Requests` `BeautifulSoup` `Pandas` `CSV` `Parquet` `JSON`
-
-## AI / Vision
-
-`YOLOv8` `OpenCV` `Optical Flow` `MLflow` `Optuna` `Jupyter Notebook`
-
-## Backend / Frontend
-
-`Node.js` `Express` `React` `Vite` `TypeScript` `JavaScript` `EJS` `JWT` `MySQL`
-
-## Mobile / Sensor
-
-`Android Java` `SensorManager` `TYPE_STEP_COUNTER` `GPS` `React Native` `Expo`
-
-## Finance / Market APIs
-
-`Binance API` `yfinance` `FRED API` `UN Comtrade API`
 
 ---
 
-# How to Read This Archive
+## 04. 기술 포트폴리오 및 개발 기록
 
-이 아카이브는 특정 직무 하나에 맞춘 최종 포트폴리오가 아닙니다.
-필요에 따라 아래처럼 꺼내볼 수 있는 프로젝트 기록입니다.
+[Engineering Showcase](https://github.com/whan1569/Engineering-Showcase) · [산업현장 기술 기록](https://github.com/whan1569/Woojin_works)
 
-## Device / Embedded / PLC 방향
+<details>
+<summary><b>기타 개발 및 실험 기록</b></summary>
 
-* [Woojin_works](https://github.com/whan1569/Woojin_works)
-* [StepTrace_Android](https://github.com/whan1569/StepTrace_Android)
-* [VisionDrive_Risk](https://github.com/whan1569/VisionDrive_Risk)
+| 프로젝트 | 구현 내용 |
+|---|---|
+| [Item Listup](https://github.com/whan1569/Item_listup) | 비정형 상품 정보 수집·정제·규칙 기반 분류 |
+| [Car Parts Scan](https://github.com/whan1569/car_parts_scan) | YOLOv8 기반 이미지 세그멘테이션 학습 |
+| [Car Parts Scan AutoML](https://github.com/whan1569/car_parts_scan-AutoML-MLflow-) | MLflow 기반 실험 추적 및 지표 비교 |
+| [Fund Data Collector](https://github.com/whan1569/fund_data_collector) | 자산군별 데이터 수집 및 Parquet 저장 |
+| [Coin](https://github.com/whan1569/Coin) | 가상자산 데이터 수집 및 시각화 |
+| [Nara](https://github.com/whan1569/nara) | 공공조달 데이터 활용 |
+| [TradingBot](https://github.com/whan1569/TradingBot) | 거래 시스템 구조 실험 |
 
-## Data / Pipeline / Automation 방향
+[전체 개발 기록 및 기존 프로젝트 분류](./ARCHIVE.md)
 
-* [fund_data_collector](https://github.com/whan1569/fund_data_collector)
-* [UN_Comtrade_Collector](https://github.com/whan1569/UN_Comtrade_Collector)
-* [Item_listup](https://github.com/whan1569/Item_listup)
-* [nara](https://github.com/whan1569/nara)
+</details>
 
-## AI / Vision / Experiment Tracking 방향
-
-* [car_parts_scan](https://github.com/whan1569/car_parts_scan)
-* [car_parts_scan-AutoML-MLflow-](https://github.com/whan1569/car_parts_scan-AutoML-MLflow-)
-* [VisionDrive_Risk](https://github.com/whan1569/VisionDrive_Risk)
-* [AI_training](https://github.com/whan1569/AI_training)
-
-## Web / Service / Recommendation 방향
-
-* [team3_web](https://github.com/whan1569/team3_web)
-* [Team3](https://github.com/whan1569/Team3)
-* [TOPIK](https://github.com/whan1569/TOPIK)
-* [SkinNote_OPS](https://github.com/whan1569/SkinNote_OPS)
-
-## Finance / Market System 방향
-
-* [Coin](https://github.com/whan1569/Coin)
-* [TradingBot](https://github.com/whan1569/TradingBot)
-* [fund_data_collector](https://github.com/whan1569/fund_data_collector)
-* [bitcoin](https://github.com/whan1569/bitcoin)
-* [Nasdaq_crawler](https://github.com/whan1569/Nasdaq_crawler)
-* [Stock_charts](https://github.com/whan1569/Stock_charts)
-
----
-
-# Archive Policy
-
-이 저장소들은 모두 완성품만을 의미하지 않습니다.
-
-아래 항목들을 구분하여 보관합니다.
-
-* 실제 사용 중인 프로젝트
-* 실사용 완료 후 현재는 보류한 프로젝트
-* 실무와 연결된 기록
-* 교육 과정에서 산출물로 만든 프로젝트
-* 개인적으로 사용하거나 반복 실행하려고 만든 시스템
-* 학습을 위해 만든 프로젝트
-* 구조를 검증하기 위한 프로젝트
-* 기술 가능성은 확인했지만 보류한 프로젝트
-* 실패하거나 중단했지만 판단 근거가 남아 있는 프로젝트
-* 코드보다 활동과 문서 기록이 중요한 저장소
-
-저는 프로젝트를 단순히 성공과 실패로만 구분하지 않습니다.
-문제를 발견하고, 구현해보고, 실제 사용 여부를 판단하고, 한계를 확인한 기록까지 남기는 것을 개발 과정의 일부로 봅니다.
-
-각 프로젝트는 이후 자기소개서, 면접, 포트폴리오 문서에서 목적에 맞게 선택적으로 꺼내기 위한 기술 기록입니다.
